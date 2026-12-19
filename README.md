@@ -3,7 +3,7 @@
 ## GPA: 3.99
 
 ## Software & Research Experiences: 
-### Data Annotation (Independent Contractor): Remote Dec 2026:
+### Data Annotation (Independent Contractor): Remote Dec 2026 - Present
 AI evaluation
 
 ### IBM Software Engineering Intern: Poughkeepsie, NY | May 2026 - August 2026
