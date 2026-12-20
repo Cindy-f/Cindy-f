@@ -1,6 +1,6 @@
 # Hi, I'm Cindy Fan - Welcome to my Github 💻
 ## 🎓 CS + Math + Statistics and Data Science Honors @ UT Austin | May 2028 graduation  
-## GPA: 3.99
+## GPA: 3.96
 
 ## Software & Research Experiences: 
 ### Data Annotation AI Engineer (Independent Contractor): Remote Dec 2026 - Present
