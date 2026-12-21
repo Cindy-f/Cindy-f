@@ -1,5 +1,6 @@
 # Hi, I'm Cindy Fan - Welcome to my Github 💻
-## 🎓 CS + Math + Statistics and Data Science Triple Major Honors @ UT Austin | May 2028 graduation  
+## 🎓 CS + Math + Statistics and Data Science Triple Major Honors @ UT Austin 
+## May 2028 graduation  
 ## GPA: 3.96
 
 ## Software & Research Experiences: 
